@@ -1,5 +1,6 @@
 **💳 BNPL Credit Risk Prediction System**
-
+**##Live Demo 
+[Try the BNPL Credit Risk Prediction System](https://sivasankari2012-bnpl-credit-risk-prediction-app-yfq1pf.streamlit.app/)**
 **📌 About the Project**
 
 
