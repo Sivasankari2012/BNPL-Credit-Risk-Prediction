@@ -1,6 +1,8 @@
 **💳 BNPL Credit Risk Prediction System**
+
 **##Live Demo 
 [Try the BNPL Credit Risk Prediction System](https://sivasankari2012-bnpl-credit-risk-prediction-app-yfq1pf.streamlit.app/)**
+
 **📌 About the Project**
 
 **An end-to-end FinTech Machine Learning project designed to assess customer credit risk and predict loan approval using customer financial and credit-related information.**
