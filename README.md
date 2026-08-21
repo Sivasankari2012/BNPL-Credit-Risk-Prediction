@@ -7,7 +7,6 @@
 
 **An end-to-end FinTech Machine Learning project designed to assess customer credit risk and predict loan approval using customer financial and credit-related information.**
 
-
 **The project combines Machine Learning + Streamlit to provide an interactive credit-risk prediction application.**
 
 ** Skills Demonstrated**
@@ -21,6 +20,19 @@
 **- Model Evaluation**
 **- Streamlit**
 
+**📁 Project Structure**
+
+**BNPL\_Project/**
+
+**├── app.py**
+
+**├── loan\_model.pkl**
+
+**├── credit\_risk\_dataset.csv**
+
+**├── requirements.txt**
+
+**└── README.md**
 
 **📊 Dataset**
 **Credit Risk Dataset from Kaggle :https://www.kaggle.com/datasets/laotse/credit-risk-dataset/data**
@@ -51,19 +63,5 @@ Future versions could include explainable AI for individual predictions, more ad
 The BNPL Credit Risk Prediction System demonstrates how machine learning can be applied to a practical FinTech problem. From data preprocessing and model training to Streamlit development, GitHub management, and cloud deployment, the project provided hands-on experience across the complete ML workflow.
 I look forward to extending this project with more advanced machine learning techniques and building additional real-world AI and FinTech applications.
 
-**📁 Project Structure**
-
-**BNPL\_Project/**
-
-**├── app.py**
-
-**├── loan\_model.pkl**
-
-**├── credit\_risk\_dataset.csv**
-
-**├── requirements.txt**
-
-**└── README.md**
 
 **FinTech | Machine Learning | Python | Data Science**
-
